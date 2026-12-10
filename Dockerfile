@@ -5,7 +5,7 @@ FROM python:3.9-alpine
 WORKDIR /app
 
 # Устанавливаем зависимости
-RUN pip install --no-cache-dir pyyaml prometheus_client
+RUN pip install --no-cache-dir pyyaml==6.0.1 prometheus_client==0.19.0
 
 # Копируем скрипт экспортера
 COPY dummy_exporter.py .
